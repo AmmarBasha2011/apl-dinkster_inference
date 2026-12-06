@@ -1,0 +1,20 @@
+{
+  "name": "dinkster_inference",
+  "package": "dinkster-inference",
+  "version": "1.0.0",
+  "title": "مكتبة dinkster_inference — مكتبة comfy للغة APL للغة APL",
+  "description": "مكتبة comfy للغة APL. كلمات عربية للغة APL تلف حزمة comfy.",
+  "entry": "dinkster_inference_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dinkster-inference"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dinkster_inference"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dinkster_inference"
+}
