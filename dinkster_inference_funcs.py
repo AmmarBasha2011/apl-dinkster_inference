@@ -1,8 +1,8 @@
 """مولّد تلقائياً — مكتبة dinkster_inference لـ APL.
 
-مكتبة comfy للغة APL.
+مكتبة dinkster_inference — مكتبة comfy للغة APL.
 
-كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية comfy، وتُرجم كل اسم إلى مسار
+كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية dinkster_inference، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
 """
 
@@ -382,12 +382,12 @@ DINKSTER_INFERENCE_CONSTS = {
     "كومفي_ينتيرنال_تسجيل_ديتيل_2": "dinkster_inference.internal_logging.DETAIL",
 }
 
-IMPORT_MODULES = ['comfy', 'dinkster_inference.anonymous_file', 'dinkster_inference.audio', 'dinkster_inference.checkpoint_convert', 'dinkster_inference.cli_args', 'dinkster_inference.comfy_types', 'dinkster_inference.conds', 'dinkster_inference.configurable', 'dinkster_inference.diffusers_convert', 'dinkster_inference.float', 'dinkster_inference.gguf', 'dinkster_inference.internal_logging', 'dinkster_inference.latent_formats', 'dinkster_inference.lora_convert', 'dinkster_inference.memory_management', 'dinkster_inference.model_sampling', 'dinkster_inference.nested_tensor', 'dinkster_inference.options', 'dinkster_inference.patcher_extension', 'dinkster_inference.pixel_space_convert', 'dinkster_inference.quant_ops', 'dinkster_inference.storage', 'dinkster_inference.system_memory', 'dinkster_inference.utils']
-IMPORT_CHECK = r"(?<![\w.])(?:comfy)\."
+IMPORT_MODULES = ['dinkster_inference', 'dinkster_inference.anonymous_file', 'dinkster_inference.audio', 'dinkster_inference.checkpoint_convert', 'dinkster_inference.cli_args', 'dinkster_inference.comfy_types', 'dinkster_inference.conds', 'dinkster_inference.configurable', 'dinkster_inference.diffusers_convert', 'dinkster_inference.float', 'dinkster_inference.gguf', 'dinkster_inference.internal_logging', 'dinkster_inference.latent_formats', 'dinkster_inference.lora_convert', 'dinkster_inference.memory_management', 'dinkster_inference.model_sampling', 'dinkster_inference.nested_tensor', 'dinkster_inference.options', 'dinkster_inference.patcher_extension', 'dinkster_inference.pixel_space_convert', 'dinkster_inference.quant_ops', 'dinkster_inference.storage', 'dinkster_inference.system_memory', 'dinkster_inference.utils']
+IMPORT_CHECK = r"(?<![\w.])(?:dinkster_inference)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 DINKSTER_INFERENCE_HELP = [
-    "# dinkster_inference - مكتبة comfy للغة APL",
+    "# dinkster_inference - مكتبة dinkster_inference — مكتبة comfy للغة APL",
 ]
 
 _DINKSTER_INFERENCE_TOKEN = re.compile(
